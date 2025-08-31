@@ -1,0 +1,5 @@
+rootProject.name = 'AITester'
+
+include 'AITester-api'
+include 'AITester-autotest'
+include 'AITester-common'
